@@ -55,3 +55,7 @@ public class AnagramImmutable
 * If you get an error like *Inconsistent accessibility: parameter type ... is less accessible than method ...*, check [this *StackOverflow* answer](https://stackoverflow.com/a/6229537/3548127).
 * When the type of a variable in an assignment is obvious, prefer `var` (e.g. `var results = new List<string>();` instead of `List<string> results = new List<string>();`).
 * When using dependency injection, avoid `static` members in classes.
+
+## Error Handling
+
+* Use `Console.Error.WriteLine(...)` if you want to print error messages on the screen. It will use STDERR instead of STDOUT.
