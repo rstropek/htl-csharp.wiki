@@ -11,6 +11,8 @@ This Wiki page contains tips based on student homework.
 * If you build multiple projects that logically belong to a single application, create a *single* solution with *multiple* projects ([docs](https://docs.microsoft.com/en-us/visualstudio/ide/solutions-and-projects-in-visual-studio)).
 * Choose meaningful names, not names like `Class1` or `IClass1`.
 * In C#, class and members names should start with an uppercase letter (e.g. `CombineFiles` instead of `combineFiles`).
+* Instead of `myString == ""`, use [`String.IsNullOrEmpty`](https://docs.microsoft.com/en-us/dotnet/api/system.string.isnullorempty).
+* Instead of `""`, use [`String.Empty`](https://docs.microsoft.com/en-us/dotnet/api/system.string.empty)
 
 ## LINQ
 
