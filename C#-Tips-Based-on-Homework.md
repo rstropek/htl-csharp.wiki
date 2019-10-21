@@ -13,7 +13,7 @@ This Wiki page contains tips based on student homework.
 * In C#, class and members names should start with an uppercase letter (e.g. `CombineFiles` instead of `combineFiles`).
 * Instead of `myString == ""`, use [`String.IsNullOrEmpty`](https://docs.microsoft.com/en-us/dotnet/api/system.string.isnullorempty).
 * Instead of `""`, use [`String.Empty`](https://docs.microsoft.com/en-us/dotnet/api/system.string.empty)
-* Avoid `for (int i = 0; i < myArray.Length; i++) { ... }`, consider `foreach` in such cases.
+* Avoid `for (int i = 0; i < myArray.Length; i++) { ... }`, consider `foreach (var item in myArray) { ... }` in such cases.
 
 ## LINQ
 
